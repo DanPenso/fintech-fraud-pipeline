@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Docker Data (Do not upload your database files!)
+postgres-data*/
+redpanda-data*/
+redpanda-console-data*/
+
+# Environment variables (Security)
+.env
+
+# IDE settings
+.vscode/
+.idea/
+.cursorrules
